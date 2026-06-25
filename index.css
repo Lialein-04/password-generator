@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'Karla';
+    src: url("./Karla/Karla-VariableFont_wght.ttf");
+}
+
+body {
+    margin: 0;
+}
+
+#main {
+    width: 500px;
+    height: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    color: white;
+    background: #1F2937;
+    font-family: 'Karla', sans-serif;
+}
+
+.container {
+    margin: auto 35px;
+}
+
+h1 {
+    font-weight: 900;
+    margin-top: 60px;
+    margin-bottom: 0;
+}
+
+#subtitle {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.green {
+    color: #4ADF86;
+}
+
+button {
+    margin-top: 51px;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    background: #14a071;
+    color: #ffffff;
+}
+
+button:hover {
+    background: #14a071bb;
+}
+
+#passwords {
+    margin: 35px auto;
+    border-top: 1px solid #2F3E53;
+    display: flex;
+    justify-content: space-between;
+}
+
+.password-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+.password {
+    background: #273549;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 211px;
+    height: 39px;
+    border-radius: 6px;
+}
+
+.copy-btn {
+    margin-top: 10px;
+}
